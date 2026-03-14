@@ -1,0 +1,2 @@
+model,observed_f1,perm_mean_f1,perm_std_f1,p_value,n_permutations
+RandomForest,0.8666666666666668,0.12251683333333332,0.05250737629518657,0.0,1000
